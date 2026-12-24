@@ -1,0 +1,9 @@
+# Your family's data stays out of git
+my-tree/
+backups/
+*.ged
+*.ged.*
+*.GED
+*.html
+!example/example.ged
+__pycache__/
