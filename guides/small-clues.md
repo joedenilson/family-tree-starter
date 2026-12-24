@@ -40,6 +40,10 @@ A local paper printed who sent Mass cards, wreaths and telegrams. It listed the 
 
 One online condolence under a death notice, with a townland beside it, located a grandmother's home place.
 
+In another book of 415 messages, a single neighbour's line, "many fond memories of Bridgie starring in the plays in Errew Macra",
+tied a woman to the district her father's family farmed, which was the one thing her own record could not show.
+A book of 14 messages revealed that a great-aunt had been a national school teacher: nobody left alive had mentioned it.
+
 ## A brother's certificate
 
 Our own ancestor's record didn't name her parents. Her brother had emigrated, and his New York certificate named both.

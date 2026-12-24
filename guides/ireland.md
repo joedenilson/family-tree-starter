@@ -18,7 +18,8 @@ Checked December 2026. Sites change, so confirm before relying on anything here.
 Paid: Irish Newspaper Archives is the best value for obituaries and local news.
 Ancestry has a name index to the Catholic registers, which tells you which page to read on the free site.
 
-**RootsIreland bans AI assistants, and accounts have been closed.** Search it yourself, not through an AI.
+**RootsIreland bans AI assistants, and accounts have been closed. rip.ie bars them too.** Use those two yourself, not through an AI:
+save the pages as an ordinary visitor and let the AI read your copies.
 
 ## Order that works
 

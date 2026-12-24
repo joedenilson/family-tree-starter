@@ -19,6 +19,14 @@ Best for: survivors lists, married names of daughters, who emigrated and where t
 - **Free:** [Brooklyn newspapers](https://bklyn.newspapers.com/), [Legacy](https://www.legacy.com/) for recent American obituaries,
   [rip.ie](https://rip.ie/), funeral directors' sites, and local papers' and radio stations' own death notices.
 
+**Read the condolence messages, not just the notice.** They are where someone writes "my first cousin", names the home place, or
+remembers the person as a child. A notice gives you facts; the messages give you relationships. Many sites put them on a separate
+"Condolences" page, and print the whole book to one PDF.
+
+**But check the site's rules first.** rip.ie, the main Irish death-notice site, tells AI assistants to stay out entirely, and
+RootsIreland has closed accounts over it. On a site like that, read and save the pages yourself as an ordinary visitor, then ask
+the AI to help you read your own copies. Don't let it browse the site for you, and never tell it to work around a block.
+
 How to search them:
 - The computer's reading of old print is poor. Search the townland as well as the surname, and try misspellings.
 - If you know the date of a death or court case, skip the search and read that week's and the next week's paper.
