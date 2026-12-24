@@ -65,4 +65,5 @@ Later sessions: read `my-tree/NOTES.md` and `my-tree/research-todo.md` first.
 
 ## Where to look
 
-`guides/ireland.md` and `guides/elsewhere.md`. Sites change, so check that a link works before relying on it.
+`guides/ireland.md` and `guides/elsewhere.md` first, then `guides/side-avenues.md` when those run out.
+`guides/small-clues.md` shows what to notice in a record: brackets, neighbours, informants, witnesses, guarantors. Sites change, so check that a link works before relying on it.

@@ -39,6 +39,8 @@ Ancestry has a name index to the Catholic registers, which tells you which page 
   and 1851 censuses, can name **both parents**. Try them for anyone alive and over 70 after 1909.
 - The Valuation Office's revision books follow a farm from holder to holder after Griffith's. Some are on FamilySearch.
 
+Stuck? See [side avenues](side-avenues.md): newspapers, probate, dog licences, court books and more.
+
 ## For an AI or a programmer
 
 The census has a public search service that returns data directly:
