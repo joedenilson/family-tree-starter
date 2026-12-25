@@ -22,6 +22,7 @@ most useful next steps. Put "ask a relative" ahead of any search that can wait.
 - Label every fact: PROVEN (a record that clearly fits this person), PROBABLE (fits, but something is missing),
   FAMILY SAYS (who told us) or LEAD (another person's tree, a site's hint, a guess).
 - Other people's online trees are leads only, however many of them agree. They copy each other.
+- An ancestor is only as sure as the parent links below them. Before going further back, tell me which link is weakest.
 - A matching name is not a match. Before you accept a record, compare the parents, spouse, children, exact place and
   occupation with what we know. Tell me who else of that name lived nearby and why it isn't them.
 - Ages in old records are often wrong by several years. Names of relatives and places are better evidence.

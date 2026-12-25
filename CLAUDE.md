@@ -23,7 +23,7 @@ Later sessions: read `my-tree/NOTES.md` and `my-tree/research-todo.md` first.
 ## The helper
 
 `python3 tree.py` lists the commands (`py tree.py` on Windows): `check`, `find`, `show`, `ancestors`, `gaps`,
-`backup`, `share`, `page`. It never changes the tree. Use `find` and `show` instead of reading the whole file.
+`weakest`, `backup`, `share`, `page`. It never changes the tree. Use `find` and `show` instead of reading the whole file.
 
 ## Editing the tree
 
@@ -48,7 +48,9 @@ Later sessions: read `my-tree/NOTES.md` and `my-tree/research-todo.md` first.
 - Before adding a new match, compare it with everything already recorded for that person and their household.
 - Write notes from the record itself, not from memory or a summary. Use quotation marks only for exact words.
 - Say if you read the image, or only an index or transcript. Never invent a reference or link.
-- A blocked page, CAPTCHA, error or rate limit is not "no results". Log it as not searched.
+- A blocked page, CAPTCHA, error or rate limit is not "no results". Log it as not searched. Test a search on a record known to exist.
+- An ancestor is only as sure as the parent links below them. Run `weakest` before going further back, and settle the top one first.
+- Transcribe a record word for word before interpreting it, and keep the text beside the image.
 - Log every search in `my-tree/research-log.md` when you do it, including blanks and people ruled out, with the reason.
 - Save a copy of every record image you rely on in `my-tree/records/`, where the site's terms allow. Links die and
   subscriptions lapse.
@@ -66,4 +68,5 @@ Later sessions: read `my-tree/NOTES.md` and `my-tree/research-todo.md` first.
 ## Where to look
 
 `guides/ireland.md` and `guides/elsewhere.md` first, then `guides/side-avenues.md` when those run out.
+`guides/using-ai-well.md` has the checks to run on your own work, including a blind re-reading of records.
 `guides/small-clues.md` shows what to notice in a record: brackets, neighbours, informants, witnesses, guarantors. Sites change, so check that a link works before relying on it.

@@ -34,12 +34,13 @@ Nothing to install. Good for your first few evenings, and for reading old record
 | `PROMPT.md` | The all-in-one prompt for any AI chat |
 | `CLAUDE.md` | The rules the AI follows when working in this folder |
 | `guides/method.md` | How to tell whether a record is really your person |
+| `guides/using-ai-well.md` | Checks and habits from other people using AI for family history, and from us |
 | `guides/ireland.md` | Irish records: what's free, and the traps |
 | `guides/elsewhere.md` | Britain, New York and the rest of the US |
 | `guides/side-avenues.md` | Newspapers, wills, dog licences, court books, land, DNA and other ways round a dead end |
 | `guides/small-clues.md` | True examples of one odd line in a record opening up a family |
 | `templates/` | Research log, to-do list, questions for relatives |
-| `tree.py` | Checks the tree for damage, finds gaps, makes a page to browse and a copy that's safer to share |
+| `tree.py` | Checks the tree for damage, finds gaps and the weakest links, makes a page to browse and a copy that's safer to share |
 | `example/` | A tiny invented tree to try things on |
 
 Try the helper: `python3 tree.py page example/example.ged example.html`, then open `example.html`.

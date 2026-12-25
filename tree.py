@@ -6,6 +6,7 @@
   python3 tree.py show      tree.ged I12          everything recorded about one person
   python3 tree.py ancestors tree.ged I1           direct line, numbered (2 = father, 3 = mother...)
   python3 tree.py gaps      tree.ged I1           direct-line facts that are missing or have no source
+  python3 tree.py weakest   tree.ged I1           parent links to check first: least proof, most ancestors behind
   python3 tree.py backup    tree.ged              dated copy in backups/ (do this before every edit)
   python3 tree.py share     tree.ged out.ged      copy with living people and private notes removed
   python3 tree.py page      tree.ged out.html     one-file web page to browse; living people hidden
@@ -220,6 +221,34 @@ def gaps(t, pid):
               "-" if t.living(p) else grade(r.all("DEAT", "BURI"))))
 
 
+DOUBT = re.compile(r"\b(?:PROBABL[EY]|POSSIBL[EY]|LEAD|UNPROVEN|UNCERTAIN|CONFLICT)\b")   # capitals only: these are labels
+
+
+def weakest(t, pid):
+    """An ancestor is only as good as the parent links below them, so rank links by doubt and by who depends on them."""
+    line = dict(t.ancestors(pid))
+    def behind(n): return 1 + sum(behind(m) for m in (2 * n, 2 * n + 1) if m in line)
+    def sourced(events): return any(k.tag == "SOUR" for e in events for k in e.walk())
+    rows = []
+    for n, p in line.items():
+        if not any(m in line for m in (2 * n, 2 * n + 1)): continue
+        fid = t.families(p, "FAMC")[0]
+        fam, child = t.fams[fid], t.people[p]
+        link = next(k for k in child.all("FAMC") if k.value.strip() == "@%s@" % fid)
+        notes = [x.text() for rec in (fam, link) for x in rec.all("NOTE")]
+        said = [" ".join(x[max(0, m.start() - 60):m.end() + 60].split()) for x in notes for m in [DOUBT.search(x)] if m]
+        if said: grade, why = 0, "doubt noted"
+        elif not (sourced(child.all("BIRT", "BAPM", "CHR")) or sourced([fam, link])): grade, why = 1, "no source"
+        else: grade, why = 2, "has a source"
+        rows.append((grade, -sum(behind(m) for m in (2 * n, 2 * n + 1) if m in line), n, p, why, said))
+    print("%-16s %-7s %s" % ("Parent link", "Behind", "Child and parents"))
+    for grade, minus, n, p, why, said in sorted(rows):
+        print("%-16s %-7d %s  <-  %s" % (why, -minus, t.label(p), " and ".join(t.name(q) for q in t.parents(p) if q)))
+        if said: print(" " * 25 + "note: ..." + said[0] + "...")
+    print("\n'Behind' is how many ancestors are lost if that link is wrong. 'Has a source' only means one is attached:"
+          "\nopen it and see whether it names the parents. 'Doubt noted' may turn out to be about something else: read the note.")
+
+
 def bios(rec): return [n.text()[4:].strip() for n in rec.all("NOTE") if n.text().startswith("BIO:")]
 
 
@@ -312,7 +341,7 @@ def backup(path):
 
 
 def main(a):
-    need = {"check": 2, "backup": 2, "find": 3, "show": 3, "ancestors": 3, "gaps": 3, "share": 3, "page": 3}
+    need = {"check": 2, "backup": 2, "find": 3, "show": 3, "ancestors": 3, "gaps": 3, "weakest": 3, "share": 3, "page": 3}
     include = "--include-living" in a
     a = [x for x in a if x != "--include-living"]
     if len(a) < 2 or a[0] not in need or len(a) != need[a[0]]: print(__doc__); return 2
@@ -328,6 +357,7 @@ def main(a):
     if pid not in t.people: print("No person with ID %s. Use find to get the ID." % pid); return 2
     if a[0] == "show": show(t, pid)
     if a[0] == "gaps": gaps(t, pid)
+    if a[0] == "weakest": weakest(t, pid)
     if a[0] == "ancestors":
         for n, p in t.ancestors(pid): print("%s%d. %s" % ("  " * (n.bit_length() - 1), n, t.label(p)))
     return 0

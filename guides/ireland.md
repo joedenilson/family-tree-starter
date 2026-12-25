@@ -47,5 +47,7 @@ Stuck? See [side avenues](side-avenues.md): newspapers, probate, dog licences, c
 The census has a public search service that returns data directly:
 [1901 and 1911 documentation](https://api-census.nationalarchives.ie/census/docs). 1926 is separate:
 `https://c26-api.nationalarchives.ie/api/census/query_c26a?surname__icontains=NAME&county=COUNTY&limit=50`.
-Leave 2-3 seconds between requests. Error 429 means slow down, not "no results". Old
+Each result names its form (`aform_name`), and the picture of it
+is at `https://c26-api.nationalarchives.ie/api/census/image_c26/` plus that name (follow the redirect). Forms give children's
+ages in months, which the index leaves out. Leave 2-3 seconds between requests. Error 429 means slow down, not "no results". Old
 `census.nationalarchives.ie/pages/...` links have stopped working.
